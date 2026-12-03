@@ -1,83 +1,48 @@
-<p align="center"><img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Hello+Friend;Welcome+to+my+Github+profile" data-canonical-src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Hello+Friend;Welcome+to+my+Github+profile;width=500&amp;height=50" style="max-width: 100%;"></p>
-<!--
+<p align="center"><img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Hello+Friend;Data+%26+Analytics+Engineer;AI+agents+%E2%80%A2+Web+%E2%80%A2+Games&width=520&height=50" /></p>
+
+## 🇺🇸 About me
+
+Data & web analytics specialist with **7 years in consulting**, running several client projects at the same time for national and international brands. I work on the engineering side of measurement (GA4, Google Tag Manager, dataLayer, Adobe) and I build software on the side: **AI agents and local LLMs**, web and mobile apps, and games in **Godot**.
+
+- **Senior Data Analyst** at **Webjump (AI/R Group - Compass UOL)** (Feb/2025 - now)
+- **Web Analytics Analyst** at **Media.Monks** (May/2023 - Oct/2024)
+- **Data Analyst** at **Hoffmann-La Roche**, DASO team (Data and Analytics Solution Organization), as **Business Analyst** in SCRUM (May/2022 - Jan/2023)
+- **Senior Data Analyst** at **Proethic Consulting of Compliance** (2019 - 2024)
+- Led, as sole technical and project owner, an international project for **Yamaha**, 100% in English
+- Studies: Computer Science (Universidade Cruzeiro do Sul) · Statistics and Data Science (USP São Carlos)
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [yugidex](https://github.com/ronaldosegundojr/yugidex) | Yu-Gi-Oh! companion app: deck builder, card maker, life-points calculator · [live](https://yugidex.vercel.app) | React 19, Vite, MUI |
+| [mcps](https://github.com/ronaldosegundojr/mcps) | MCP servers that turn LM Studio into a local AI agent | TypeScript, MCP, Ollama |
+| [orkut-clone](https://github.com/ronaldosegundojr/orkut-clone) | Orkut-style social network, full stack · [live](https://orkut-clone-eta.vercel.app) | React, Express, SQLite, JWT |
+| [taro-cyberdeck](https://github.com/ronaldosegundojr/taro-cyberdeck) | Retro TUI tarot & OS suite for a Raspberry Pi cyberdeck | Electron, Node, JS |
+| [site.ronaldosegundojr](https://ronaldosegundojr.github.io/site.ronaldosegundojr/) | Personal portfolio | HTML, CSS, JS |
+
+In progress: a turn-based RPG (WebGPU, being ported to **Godot 4**) and a pixel-art roguelite in Godot 4.
+
+## 🧰 Skills
+
+- **Analytics & data:** Google Analytics 4, Google Tag Manager, dataLayer, Adobe Analytics, Adobe Real-Time CDP, Adobe CJA, Tealium, Meridian MMM, Looker Studio, Tableau, BigQuery, SQL
+- **Software:** JavaScript, TypeScript, Python, HTML, CSS, React, Next.js, React Native, Expo, Node.js, Flask, Electron
+- **AI:** LLM apps and agents, MCP, local LLMs (LM Studio, Ollama, llama.cpp), Claude, OpenCode, DeepSeek, machine learning fundamentals
+- **Infra & tools:** Linux (Ubuntu, Debian, Kali), Docker, Google Cloud Platform, Raspberry Pi / CasaOS self-hosting, Git
+- **Games:** Godot Engine 4 (GDScript), game design for turn-based RPGs and roguelites
+
 <p align="center">
-  <a href="#">
-    <img align="center" width="450" src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" />
-  </a>
-</p>
--->
-
-</br>
-</br>
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img
-      align="center"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=ronaldosegundojr&layout=compact&theme=merko"
-    />
-  </a>
-  <!--
-<a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=ronaldosegundojr&theme=merko">
-  </a>
-</p>
--->
-
-
-<h3 align="center"><b>Linguagens e Ferramentas:</b></h3>
-<p align="center">
-<code><img height="30" src="https://cdn.picpng.com/logo/language-logo-python-44976.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
-<code><img height="30" src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
- </p>
-
-<h3><b>🇺🇸 - English</b></h3>
-
-- <b>Senior Data Analyst</b> at <b>Webjump (AI/R Group - Compass UOL)</b> (Fev/2025 - now)
-- <b>Web Analytics Analyst</b> at <b>Media.Monks</b> (Mai/2023 - Out/2024)
-- <b>Data Analyst</b> at <b>Hoffmann–La Roche</b> working on the team <b> DASO (Data and Analytics Solution Organization)</b> as a <b>Business Analyst (BA)</b> inside model <b> SCRUM. </b> (Mai/2022 - Jan/2023)
-- <b>Senior Data Analyst in 5 years working as Data Analyst</b> at <b>Proethic Consulting of Compliance (2019 - 2024)</b>.
-- Area of **Statistics and Data Science**
-- Main Technologies: Google Analytics 4, Google Tag Maneger, Looker Studio, Adobe Analytics, Adobe CDP, Adobe CJA, Meridian MMM, Tealium, Docker, Google Cloud Platform, Big Query, SQL, Python, Tableau, Javascript, SCRUM, HTML, CSS, Git, Flask, React, Nextjs, React Native, Expo, Godot Game Engine.
-
-<h3><b>🇧🇷 - Português Brasil</b></h3></p>
-
-- <b>Senior Data Analyst</b> na <b>Webjump (AI/R Group - Compass UOL)</b> (Fev/2025 - atualmente)
-- <b>Web Analytics Analyst</b> na <b>Media.Monks</b> (Mai/2023 - Out/2024)
-- <b>Analista de Dados</b> na <b>Hoffmann–La Roche</b> atuando no time <b>DASO (Data and Analytics Solution Organization)</b> como <b>Business Analyst (BA)</b> dentro do modelo <b>SCRUM.</b>  (Mai/2022 - Jan/2023)
-- <b>Analista de Dados Senior</b> na <b>Proethic Consultoria de Compliance</b> - <b> 5 anos de experiência (2019 - 2024)</b>.
-- Área de **Estatística e Ciência de Dados**
-- Principais Tecnologias: Google Analytics 4, Google Tag Maneger, Looker Studio, Adobe Analytics, Adobe CDP, Adobe CJA, Meridian MMM, Tealium, Docker, Google Cloud Platform, Big Query, SQL, Python, Tableau, Javascript, SCRUM, HTML, CSS, Git, Flask, React, Nextjs, React Native, Expo, Godot Game Engine.
-
-
-<h3><b>Contato :iphone: </b></h3>
-<p align="center">
-      <a href="https://ronaldosegundojr.github.io/site.ronaldosegundojr/">
-    <img src="https://cdn-icons-png.flaticon.com/512/7867/7867852.png" alt="Icon" width="100px" height="80px">
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://github.com/ronaldosegundojr">
-        <img  src="https://img.shields.io/badge/github-%23100000.svg?&style=for-the-badge&logo=github&logoColor=white&link=mailto:https://github.com/ronaldosegundojr">
-    </a>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="mailto:ronaldosegundojr@usp.br">
-        <img src="https://img.shields.io/badge/gmail-D14836?&style=for-the-badge&logo=gmail&logoColor=white&link=mailto:ronaldosegundojr@usp.br">
-    </a>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/r-segundojr">
-        <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white&link=mailto:https://www.linkedin.com/in/r-segundojr/">
-    </a>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ronaldosegundojr&layout=compact&theme=merko" />
 </p>
 
-<p align="center"> 
+## 🇧🇷 Sobre mim
 
- ## Total de Visitas no perfil :detective: <br>
- <p align="left"> 
-   <img alingn="left" src="https://profile-counter.glitch.me/ronaldosegundojr/count.svg" />
- </p>
- 
-  ![Snake animation](https://github.com/ronaldosegundojr/ronaldosegundojr/dist/github-contribution-grid-snake.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9)
- 
+Especialista em dados e web analytics com **7 anos em consultoria**, tocando vários projetos de clientes ao mesmo tempo para marcas nacionais e internacionais. Atuo no lado de engenharia da mensuração (GA4, GTM, dataLayer, Adobe) e desenvolvo **agentes de IA e LLMs locais**, apps web e mobile e jogos na **Godot**. Liderei sozinho, como responsável técnico e pelo projeto, um projeto internacional para a **Yamaha**, 100% em inglês.
+
+## 📫 Contact
+
+<p align="center">
+  <a href="https://ronaldosegundojr.github.io/site.ronaldosegundojr/"><img src="https://img.shields.io/badge/portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="mailto:ronaldosegundojr@usp.br"><img src="https://img.shields.io/badge/email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/r-segundojr"><img src="https://img.shields.io/badge/linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
